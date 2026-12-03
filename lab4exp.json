@@ -1,0 +1,217 @@
+{
+  "descriptor_type": "simulation",
+  "architecture": "golden_cove",
+  "experiment": "lab4exp",
+  "workload_manager": "manual",
+  "root_dir": "/path/to/run-root",
+  "application_dir": "/path/to/applications",
+  "scarab_path": "/path/to/scarab",
+  "scarab_build": "opt",
+  "traces_dir": "/path/to/traces",
+  "top_simpoint": true,
+  "simulations": [
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "perlbench_r",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "perlbench_r_2",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "perlbench_r_3",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "gcc_r",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "gcc_r_2",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "gcc_r_3",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "gcc_r_4",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "gcc_r_5",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "mcf_r",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "omnetpp_r",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "xalancbmk_r",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "x264_r",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "x264_r_2",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "x264_r_3",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "deepsjeng_r",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "leela_r",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "exchange2_r",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "xz_r",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "xz_r_2",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    },
+    {
+      "suite": "spec2017",
+      "subsuite": "rate_int_v2",
+      "workload": "xz_r_3",
+      "cluster_id": null,
+      "simulation_type": "memtrace",
+      "warmup": null
+    }
+  ],
+  "configurations": {
+    "baseline": {
+      "params": "--pref_framework_on 1 --pref_throttle_on 0 --pref_throttlefb_on 0 --pref_num_l1_prefetchers 1 --pref_l1_prefetchers TYPE_STREAM,DEST_L1 --pref_num_dcache_prefetchers 0 --pref_num_mlc_prefetchers 0 --pref_oracle_train_on 0 --pref_analyze_load 0 --pref_polbv_on 0 --pref_hfilter_on 0 --pref_dl0_fill_dcache 1 --stream_buffer_n 16 --train_filter_size 32 --stream_length 16 --stream_prefetch_n 2 --stream_start_dis 1 --stream_train_num 4 --pref_stridepc_table_n 1024 --pref_stridepc_degree 4 --pref_stridepc_distance 16 --pref_stridepc_trainnum 2 --pref_stridepc_startdis 4 --pref_stridepc_useloadaddr 0 --inst_limit 60000000 --full_warmup 50000000",
+      "binary": "scarab_63fc7eb.opt",
+      "slurm_options": "",
+      "memory_overhead_mb": 0
+    },
+    "stream_dcache": {
+      "params": "--pref_framework_on 1 --pref_throttle_on 0 --pref_throttlefb_on 0 --pref_num_l1_prefetchers 1 --pref_l1_prefetchers TYPE_STREAM,DEST_L1 --pref_num_dcache_prefetchers 1 --pref_num_mlc_prefetchers 0 --pref_oracle_train_on 0 --pref_analyze_load 0 --pref_polbv_on 0 --pref_hfilter_on 0 --pref_dl0_fill_dcache 1 --stream_buffer_n 16 --train_filter_size 32 --stream_length 16 --stream_prefetch_n 4 --stream_start_dis 1 --stream_train_num 4 --pref_stridepc_table_n 1024 --pref_stridepc_degree 4 --pref_stridepc_distance 16 --pref_stridepc_trainnum 2 --pref_stridepc_startdis 4 --pref_stridepc_useloadaddr 0 --pref_dcache_prefetchers TYPE_STREAM,DEST_DCACHE --inst_limit 60000000 --full_warmup 50000000",
+      "binary": "scarab_63fc7eb.opt",
+      "slurm_options": "",
+      "memory_overhead_mb": 0
+    }
+  },
+  "collect_stats": {
+    "configs": null
+  },
+  "visualize": {
+    "baseline": "baseline",
+    "counters": [
+      "IPC",
+      "Periodic_Instructions",
+      "Periodic_Cycles",
+      "CORE_PREF_DCACHE_SENT",
+      "CORE_PREF_DCACHE_USED",
+      "CORE_PREF_DCACHE_NOT_USED",
+      "CORE_PREF_MLC_SENT",
+      "CORE_PREF_MLC_USED",
+      "CORE_PREF_MLC_NOT_USED",
+      "DCACHE_PREF_LATE",
+      "MLC_PREF_LATE",
+      "DCACHE_MISS",
+      "DCACHE_MISS_OFFPATH",
+      "MLC_MISS_ONPATH",
+      "MLC_MISS_ONPATH_DFETCH",
+      "CORE_EVICTED_MLC_PREF_NOT_USED",
+      "NODE_INST_COUNT"
+    ]
+  },
+  "mem": {
+    "collection_baseline": null,
+    "fallback_mb": 16384
+  }
+}
